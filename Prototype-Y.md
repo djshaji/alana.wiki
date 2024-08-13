@@ -22,12 +22,17 @@ Horizontal scroll with knobs
 - Generic LV2 Plugin Host
 - Mixer
 - Advanced Mixer (pavucontrol)
+- Advanced Audio Router (Qjackctl)
 - VU Meter (?)
 - AVS / ProjectM
 - Audacity with auto input from processed audio using kernel modules (?)
 - Hydrogen (?)
+- MPV / Audacious / Image Viewer Gallery
+- Web Browser
 - Other cool audio apps downloadable (?)
 - Software Installer aka gnome-software like (?)
 ## Hardware Support
 - [USB Audio Gadget using the g_audio module](https://forums.raspberrypi.com/viewtopic.php?t=333504)
 - [USB Mass Storage Gadget](https://github.com/thagrol/Guides/blob/main/mass-storage-gadget.pdf) for syncing presets (or some other way perhaps?) maybe bluetooth?
+## Experimental
+- Separate Mic In / Out with effects?
