@@ -10,9 +10,23 @@ Either Sway or Weston. I like weston, but cannot have overlapping windows withou
 - Bar with date and notifications (?)
 
 ## Apps 
-- Amp Rack 
+- **Amp Rack** 
 Preset compatible with Amp Rack for Android. Would be good if we could login to see presets as well.
-- Tone smith
+- **Tone smith**
 Simple UI with preset loading / saving. 
 Horizontal scroll with knobs
-- Guitarix 
+- **Guitarix** Maybe simplified version
+- **GNUitar** maybe
+- SF Player (?) with MIDI support
+- Other Cool Synths
+- Generic LV2 Plugin Host
+- Mixer
+- Advanced Mixer (pavucontrol)
+- VU Meter (?)
+- AVS / ProjectM
+- Audacity with auto input from processed audio using kernel modules (?)
+- Hydrogen (?)
+- Other cool audio apps downloadable (?)
+- Software Installer aka gnome-software like (?)
+## Hardware Support
+- [USB Audio Gadget using the g_audio module](https://forums.raspberrypi.com/viewtopic.php?t=333504)
