@@ -8,6 +8,7 @@ Either Sway or Weston. I like weston, but cannot have overlapping windows withou
 - Icons with title
 - Wallpaper
 - Bar with date and notifications (?)
+- Controls: Volume (Mixer), Brightness, Connect Bluetooth / WiFi
 
 ## Apps 
 - **Amp Rack** 
