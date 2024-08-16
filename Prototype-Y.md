@@ -35,5 +35,6 @@ Horizontal scroll with knobs
 ## Hardware Support
 - [USB Audio Gadget using the g_audio module](https://forums.raspberrypi.com/viewtopic.php?t=333504)
 - [USB Mass Storage Gadget](https://github.com/thagrol/Guides/blob/main/mass-storage-gadget.pdf) for syncing presets (or some other way perhaps?) maybe bluetooth?
+- Wah Wah / Expression pedal circuitry and support
 ## Experimental
 - Separate Mic In / Out with effects?
