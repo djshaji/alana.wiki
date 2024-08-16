@@ -36,5 +36,6 @@ Horizontal scroll with knobs
 - [USB Audio Gadget using the g_audio module](https://forums.raspberrypi.com/viewtopic.php?t=333504)
 - [USB Mass Storage Gadget](https://github.com/thagrol/Guides/blob/main/mass-storage-gadget.pdf) for syncing presets (or some other way perhaps?) maybe bluetooth?
 - Wah Wah / Expression pedal circuitry and support
+- For now, connect replace Stranger PSP Pedal 1/4" TRS with USB cable?
 ## Experimental
 - Separate Mic In / Out with effects?
