@@ -20,7 +20,7 @@ Amp Rack Smart Pedal is a guitar multi effects processor.
 - Active area: 154.08mm × 85.92mm
 - Touch panel: True multi-touch capacitive touch panel with up to 10 points of absolution
 
-### Software 
+## Software 
 - Fully open source software stack
 - Amp Rack Pro Multi Effects Processor (Also available for Android and PC)
 - Guitarix 
@@ -30,3 +30,14 @@ Amp Rack Smart Pedal is a guitar multi effects processor.
 - MIDI Supported Software Synthesizer (SF2) 
 - Multi Track Audio Editors (DAW) 
 - 10 years guaranteed software updates
+
+## Prototype
+![small-IMG_20240922_124157526_HDR jpg](https://github.com/user-attachments/assets/01d3d8a3-0e3c-4cde-b58c-66817024f1de)
+![small-IMG_20240922_124147421 jpg](https://github.com/user-attachments/assets/e5e66e87-7b7c-451b-8110-7599f2553024)
+![small-IMG_20240922_124142218 jpg](https://github.com/user-attachments/assets/429ac3af-f2f8-4680-a519-885f0114ef4f)
+![small-IMG_20240922_124118792 jpg](https://github.com/user-attachments/assets/15ae4ed1-f4e4-48dd-9d49-eae0a6132436)
+![small-IMG_20240922_124109274_HDR jpg](https://github.com/user-attachments/assets/e7e213b2-3d54-49fa-a2ce-63b3e68beb2a)
+![small-IMG_20240922_124104969 jpg](https://github.com/user-attachments/assets/b009df69-2c4f-4831-99b2-5413dd3c1fa1)
+![small-IMG_20240922_124058108 jpg](https://github.com/user-attachments/assets/91502497-1d70-4df1-8ce5-3c2822bcbfe6)
+![small-IMG_20240922_124053267 jpg](https://github.com/user-attachments/assets/3b348db4-f4dd-43e3-947e-7199cade3f70)
+![small-IMG_20240922_124037393 jpg](https://github.com/user-attachments/assets/c356e4d7-b752-4760-962f-f82ed81d3654)
