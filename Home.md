@@ -1,1 +1,1 @@
-Welcome to the alana wiki!
+# Amp Rack Smart Pedal
