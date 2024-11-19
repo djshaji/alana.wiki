@@ -9,3 +9,5 @@ https://amprack.in/downloads/amprack-setup.exe
 3. Start Amp Rack with Administrator privileges. 
 
 **Both Amp Rack and Jack need to be run as administrators**, otherwise Amp Rack will not be able to connect to Jack.
+
+![Capture](https://github.com/user-attachments/assets/f9377a63-20f9-4100-bf14-e405ac04d850)
