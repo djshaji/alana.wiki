@@ -1,4 +1,6 @@
 # Amp Rack on Linux
+![apc](https://github.com/user-attachments/assets/ca24e3b9-b81e-4074-844c-6cca0a5af167)
+
 ## Binary packages
 - RPM x86_64 
 - DEB x86_64
